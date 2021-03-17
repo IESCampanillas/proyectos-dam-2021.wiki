@@ -37,8 +37,6 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de marz
 
 * La fecha de entrega de proyectos se publicará próximamente.
 
-* Dadas las circunstancias excepcionales en las que nos encontramos, entregado el proyecto, el alumnado deberá realizar su exposición a través de videoconferencia, para lo cual se le citará previamente para un día y una hora específicas. El alumno será responsable de que todo funcione correctamente en el momento de la exposición. Si, debido a negligencia del alumno, en el momento de la exposición no funciona el proyecto, el alumno suspenderá proyecto y pasará a presentarlo en diciembre. 
-
 * Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
 * Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
