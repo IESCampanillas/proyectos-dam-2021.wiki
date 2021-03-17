@@ -14,7 +14,8 @@
   * Presentación en formato PDF.
   * Enlace al video descriptivo
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
-  * Vídeo de 5 minutos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento.
+  * Bibliografía utilizada (manuales, enlaces a documentación, tutoriales, etc.).
+  * Vídeo de 5 minutos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento. Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
 
 
 # Anteproyecto
@@ -39,7 +40,7 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de marz
 
 * Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
-* Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
+* .
 
 * Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.
 
