@@ -1,4 +1,4 @@
-# Criterios generales
+# Normativa del proyecto
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
   - **Aplicación para dispositivos móviles**. Se puede elegir entre dos tecnologías: se puede implementar mediante **Android nativo** o bien, se puede hacer una **aplicación híbrida con Ionic** (y generar la apk para Android). Si se elige la primera opción, los requisitos mínimos están en [Programación Android](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Programaci%C3%B3n-Android), mientras que si se escoge la segunda opción, los requisitos están en [Aplicaciones híbridas con Ionic](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Aplicaciones-h%C3%ADbridas-con-Ionic-(ofic.-Acceso-a-Datos)).
@@ -16,11 +16,24 @@
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
   * Vídeo de 5 minutos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento.
 
+
+# Anteproyecto
+Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de marzo** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic), mockup, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAM al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
+
+* Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAM de este curso.
+
 * Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
 * El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos.
 
+* En el README de dicho repositorio se especificará la temática, tecnología, objetivos, mockup, etc.
+
+
+# Otros aspectos a tener en cuenta
+
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
+
+* Durante el período de realización del proyecto se realizará un checkpoint en fecha aún por determinar. 
 
 * La fecha de entrega de proyectos se publicará próximamente.
 
