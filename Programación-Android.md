@@ -24,7 +24,7 @@ En este sentido, para el desarrollo de la app deberán utilizarse:
 
 ## Acceso a los datos
 
-La persistencia se puede realizar mediante una base de datos Firebase, utilizando localmente SQLite o combinando ambas tecnologías, tal y como se estudió en clase. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema y/o estructurad de la base de datos. 
+La persistencia se puede realizar mediante una base de datos Firebase, utilizando localmente SQLite (utilizando la librería **ROOM**) o combinando ambas tecnologías, tal y como se estudió en clase. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema y/o estructurad de la base de datos. 
 
 ## Aplicación instalable
 
