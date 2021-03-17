@@ -24,7 +24,7 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de marz
 
 * Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
-* El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos.
+* El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos. Igualmente, si se desea, se pueden utilizar otras tecnologías para el desarrollo del proyecto, siempre que se también se presente una aplicación en Android o Ionic que cumplan los requisitos mínimos.
 
 * En el README de dicho repositorio se especificará la temática, tecnología, objetivos, mockup, etc.
 
