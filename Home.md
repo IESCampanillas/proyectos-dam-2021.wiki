@@ -40,7 +40,5 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de marz
 
 * Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
-* .
-
 * Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.
 
