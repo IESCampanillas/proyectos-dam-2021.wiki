@@ -12,7 +12,6 @@
   * Breve tutorial de uso de la aplicación con capturas de pantalla.
   * APK
   * Presentación en formato PDF.
-  * Enlace al video descriptivo
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
   * Bibliografía utilizada (manuales, enlaces a documentación, tutoriales, etc.).
   * Vídeo de 5 minutos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento. Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
