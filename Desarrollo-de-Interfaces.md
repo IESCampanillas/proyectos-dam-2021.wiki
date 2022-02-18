@@ -13,14 +13,14 @@ Crear una "Landing Page" como presentación del proyecto o descripción de la ap
 
 * Crear un prototipo en Figma con las siguientes características:
 
- Seleccionar un color dominante asociado a esa temática. 
- Crea una paleta de colores con el color dominante seleccionado. La paleta podrá ser monocromática, análoga o complementaria. 
- Selecciona una fuente para el prototipo. Explica la elección de esa fuente.
- Crea una combinación armónica con otra fuente, aplicando diversos pesos en la jerarquía visual. 
- Seleccionar dos colores para la fuente y background, calculando el contraste entre ellos según el estándar WCAG 2.
- Aplicar varios ejemplos en vuestra composición de “Equilibrio visual y tensión compositiva”. Explica la elección de esos elementos y qué significado 
+* Seleccionar un color dominante asociado a esa temática. 
+* Crea una paleta de colores con el color dominante seleccionado. La paleta podrá ser monocromática, análoga o complementaria. 
+* Selecciona una fuente para el prototipo. Explica la elección de esa fuente.
+* Crea una combinación armónica con otra fuente, aplicando diversos pesos en la jerarquía visual. 
+* Seleccionar dos colores para la fuente y background, calculando el contraste entre ellos según el estándar WCAG 2.
+ *Aplicar varios ejemplos en vuestra composición de “Equilibrio visual y tensión compositiva”. Explica la elección de esos elementos y qué significado 
  aporta.
- El prototipo será diseñado para una resolución de 1920 x 1080, utilizando una rejilla de 12 columnas y para una resolución móvil 360 x 640.
+* El prototipo será diseñado para una resolución de 1920 x 1080, utilizando una rejilla de 12 columnas y para una resolución móvil 360 x 640.
 
 
 ## CSS3
