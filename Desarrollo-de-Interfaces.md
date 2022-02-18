@@ -11,7 +11,7 @@ Crear una "Landing Page" como presentación del proyecto o descripción de la ap
 
 ## DISEÑO
 
-* Crear un prototipo en Figma con las siguientes características:
+Crear un prototipo en Figma con las siguientes características:
 
 * Seleccionar un color dominante asociado a esa temática. 
 * Crea una paleta de colores con el color dominante seleccionado. La paleta podrá ser monocromática, análoga o complementaria. 
